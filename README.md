@@ -17,8 +17,8 @@ A dynamic C++ application built with SFML (Simple and Fast Multimedia Library) t
 ## 🛠️ Prerequisites
 
 To build and run this project, you will need:
-1.  **C++ Compiler:** GCC/G++ (MSYS2 UCRT64 recommended for Windows users).
-2.  **SFML Library:** Version 2.5 or 2.6, properly installed and linked.
+1.  **C++ Compiler:** A compiler supporting **C++17 or newer** (MSYS2 UCRT64 recommended for Windows users).
+2.  **SFML Library:** **SFML 3** or newer, properly installed and linked.
 
 ## 📦 Project Structure
 
@@ -75,7 +75,7 @@ If you use VS Code, you can use the following configuration task to compile all 
         "${workspaceFolder}/Sorting Algorithm Visualizer/render.cpp",
         "${workspaceFolder}/Sorting Algorithm Visualizer/selection.cpp",
         "-o",
-        "\${workspaceFolder}/Sorting Algorithm Visualizer/main.exe",
+        "${workspaceFolder}/Sorting Algorithm Visualizer/main.exe",
         "-lsfml-graphics",
         "-lsfml-window",
         "-lsfml-system"
