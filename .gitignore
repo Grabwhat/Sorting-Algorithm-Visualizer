@@ -1,0 +1,9 @@
+# Ignore the compiled executable
+*.exe
+
+# Ignore VS Code configuration directory
+.vscode/
+
+# Ignore any leftover object compilation files
+*.o
+*.obj
